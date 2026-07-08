@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница не найдена</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: #f0f2f5;
+            color: #2d3436;
+        }
+        .error-container {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+        }
+        .error-code {
+            font-size: 6rem;
+            font-weight: 700;
+            color: #27ae60;
+            margin: 0;
+        }
+        .error-message {
+            font-size: 1.5rem;
+            color: #2c3e50;
+        }
+        .home-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 30px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: background 0.2s;
+        }
+        .home-link:hover {
+            background: #219a52;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <h1 class="error-code">404</h1>
+        <p class="error-message">Страница не найдена</p>
+        <a href="/" class="home-link">Вернуться на главную</a>
+    </div>
+</body>
+</html>
